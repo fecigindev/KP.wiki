@@ -1,2 +1,2 @@
 Welcome to the KP wiki!
-![](http://fecigindevkp.blogspot.com/2018/08/tanggal-penting.html)
+![tanggal penting](https://4.bp.blogspot.com/-cgfbzuvnTg8/W3GuBYULneI/AAAAAAAAAHM/WU9pfkRNuTkX8dmAlJbo00IwpfQdTGgzwCEwYBhgL/s1600/Tanggal%2Bblog.PNG)
